@@ -1,0 +1,20 @@
+{
+  "name": "atlasclient",
+  "package": "atlasclient",
+  "version": "1.0.0",
+  "title": "مكتبة atlasclient — مكتبة atlasclient للغة APL للغة APL",
+  "description": "مكتبة atlasclient للغة APL. كلمات عربية للغة APL تلف حزمة atlasclient.",
+  "entry": "atlasclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atlasclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atlasclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atlasclient"
+}
