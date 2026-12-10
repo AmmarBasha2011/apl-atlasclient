@@ -3,7 +3,7 @@
  "package": "atlasclient",
  "version": "1.0.0",
  "title": "مكتبة atlasclient للغة APL",
- "description": "مكتبة atlasclient للغة APL. كلمات عربية للغة APL تلف حزمة atlasclient.",
+ "description": "التعامل مع Apache Atlas بأسماء عربية: انتظار العمليات، وإدارة المعرّفات المولّدة.",
  "entry": "atlasclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
